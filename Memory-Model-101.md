@@ -1,7 +1,7 @@
 # Memory Model 101
 
 This doc aims to provide some ideas behind particular implementation of the atomics.net on top of .NET.
-For more detailed description of terms, please refer to [glossary](glossary.md).
+For more detailed description of terms, please refer to [glossary](Glossary).
 
 atomics.net design and implementation
 -------
